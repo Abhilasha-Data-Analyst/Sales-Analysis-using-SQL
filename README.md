@@ -1,5 +1,5 @@
 
-# Sales-Analysis-using-SQL
+# 💰 Sales-Analysis-using-SQL
 
 ## 1. About the Project
 
