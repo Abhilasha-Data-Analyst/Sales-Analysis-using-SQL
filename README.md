@@ -62,7 +62,7 @@ These techniques were used to combine multiple tables, calculate business metric
 
 ## 8. Data Analysis and Key Findings
 
-### 1. BOGOF Promotion Analysis
+### Q1. Which products with a base price greater than ₹500 are featured in 'BOGOF' promotions?
 
 - Out of 15 products, only two products with a base price above ₹500 were included in BOGOF promotions.
 - P08 – Atliq Double Bedsheet Set: ₹1,190 (effective unit price: ₹595).
@@ -71,7 +71,8 @@ These techniques were used to combine multiple tables, calculate business metric
 #### Key Findings:
 BOGOF offers creates a substantial price reduction, making it important to evaluate the associated sales volume and profitability before repeating the same offer. (Get advice from an industry expert)
 
-### 2. City-wise Store Distribution
+### Q2. What is the overview of the number of stores across each city?
+
 
 - Bengaluru had the highest store count with 10 stores.
 - Chennai followed with 8 stores, and Hyderabad had 7 stores.
@@ -84,7 +85,7 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 -The remaining 25 stores are distributed across seven cities. This distribution provides an opportunity to evaluate promotional performance in both larger retail markets and smaller regional markets.
 
 
-### 3. Overall Revenue Performance
+### Q3. What is the total revenue generated before and after promotional campaigns?
 
 - Revenue before promotions: ₹140.70 million.
 - Revenue after promotions: ₹247.98 million.
@@ -96,7 +97,7 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 
 -Further analysis of category-level revenue and profit margins would help identify the specific contributors to this growth and assess its financial sustainability
 
-### 4. Diwali Campaign hithubCategory-wise ISU% Analysis
+### Q4. What is the Incremental Sold Quantity (ISU%) and rank order for each category during Diwali?
 
 - Home Appliances recorded the highest ISU% at 244.2%.
 - Combo1 ranked second with 202.4%.
@@ -109,7 +110,7 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 -The product-level results highlight the importance of evaluating individual product performance rather than relying exclusively on category-level averages
 
 
-### 5. Top Five Products by Incremental Revenue Percentage
+### Q5. Which Top 5 products rank highest by Incremental Revenue Percentage (IR%) across all campaigns?
 
 The analysis identified the following five products among the highest IR% performers across both campaigns:
 
