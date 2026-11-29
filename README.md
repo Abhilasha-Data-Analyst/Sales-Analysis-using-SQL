@@ -73,16 +73,15 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 
 ### Q2. What is the overview of the number of stores across each city?
 
-
 - Bengaluru had the highest store count with 10 stores.
 - Chennai followed with 8 stores, and Hyderabad had 7 stores.
 - These three cities accounted for 25 out of 50 stores, representing 50% of the retail network.
 - Trivandrum and Vijayawada had the lowest store counts, with 2 stores each.
 
 #### Key Findings:
--Bengaluru, Chennai, and Hyderabad collectively account for 25 of the 50 stores, representing 50% of the retail network.
+- Bengaluru, Chennai, and Hyderabad collectively account for 25 of the 50 stores, representing 50% of the retail network.
 
--The remaining 25 stores are distributed across seven cities. This distribution provides an opportunity to evaluate promotional performance in both larger retail markets and smaller regional markets.
+- The remaining 25 stores are distributed across seven cities. This distribution provides an opportunity to evaluate promotional performance in both larger retail markets and smaller regional markets.
 
 
 ### Q3. What is the total revenue generated before and after promotional campaigns?
@@ -93,9 +92,9 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 - Overall revenue growth: 76.25%.
 
 #### Key Findings:
--Festive campaigns are a proven revenue growth engine for AtliQ Mart, justifying continued promotional investment with appropriate discount targeting and also get advice from an industry expert. 
+- Festive campaigns are a proven revenue growth engine for AtliQ Mart, justifying continued promotional investment with appropriate discount targeting and also get advice from an industry expert. 
 
--Further analysis of category-level revenue and profit margins would help identify the specific contributors to this growth and assess its financial sustainability
+- Further analysis of category-level revenue and profit margins would help identify the specific contributors to this growth and assess its financial sustainability
 
 ### Q4. What is the Incremental Sold Quantity (ISU%) and rank order for each category during Diwali?
 
@@ -107,7 +106,7 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 - Overall Diwali campaign ISU% was 66.2%.
 
   #### Key Findings:
--The product-level results highlight the importance of evaluating individual product performance rather than relying exclusively on category-level averages
+- The product-level results highlight the importance of evaluating individual product performance rather than relying exclusively on category-level averages
 
 
 ### Q5. Which Top 5 products rank highest by Incremental Revenue Percentage (IR%) across all campaigns?
@@ -121,9 +120,9 @@ The analysis identified the following five products among the highest IR% perfor
 - 5th Rank-P07 – Atliq Curtains
 
   #### Key Findings:
--All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
+- All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
 
--These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
+- These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
   
 #### **Contact**
 
