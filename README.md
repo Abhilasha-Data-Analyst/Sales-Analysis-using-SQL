@@ -38,15 +38,9 @@ AtliQ Mart's Sales Director wanted to evaluate the effectiveness of its festive 
 
 ## 6. Business Metrics and KPIs
 
-- **Total Revenue:** Revenue generated before and after promotional campaigns.
-
-- **Incremental Sold Quantity Percentage (ISU%):** Measures the percentage change in units sold after promotions compared with before promotions.
-
-  Formula: `((Quantity After - Quantity Before) / Quantity Before) × 100`
-
-- **Incremental Revenue Percentage (IR%):** Measures the percentage change in revenue after promotions compared with before promotions.
-
-  Formula: `((Revenue After - Revenue Before) / Revenue Before) × 100`
+1. Total Revenue
+2. Incremental Sold Quantity Percentage (ISU%)
+3. Incremental Revenue Percentage (IR%)
 
 ## 7. Tools and Technical Approach
 
@@ -54,13 +48,15 @@ AtliQ Mart's Sales Director wanted to evaluate the effectiveness of its festive 
 
 Key SQL concepts and techniques applied:
 
-- SELECT, DISTINCT, WHERE
-- JOIN operations
-- GROUP BY and ORDER BY
-- Aggregate functions: SUM, COUNT
-- CASE statements
-- Common Table Expressions (CTEs)
-- Ranking functions
+-SELECT and DISTINCT – Data retrieval and identification of unique records.
+-WHERE – Filtering campaign and promotional information.
+-JOIN – Combining sales, product, campaign, and store tables.
+-GROUP BY – Category-wise and city-wise aggregation.
+-ORDER BY – Sorting and ranking analytical results.
+-Aggregate Functions – SUM and COUNT for sales and store metrics.
+-CASE Statements – Calculating revenue based on promotional pricing structures.
+-Common Table Expressions (CTEs) – Organizing complex analytical queries.
+-Ranking Functions – Identifying top-performing products.
 
 These techniques were used to combine multiple tables, calculate business metrics, compare promotional performance, and identify key results.
 
@@ -72,6 +68,9 @@ These techniques were used to combine multiple tables, calculate business metric
 - P08 – Atliq Double Bedsheet Set: ₹1,190 (effective unit price: ₹595).
 - P14 – Atliq Waterproof Immersion Rod: ₹1,020 (effective unit price: ₹510).
 
+#### Key Findings:
+BOGOF offers creates a substantial price reduction, making it important to evaluate the associated sales volume and profitability before repeating the same offer. (Get advice from an industry expert)
+
 ### 2. City-wise Store Distribution
 
 - Bengaluru had the highest store count with 10 stores.
@@ -79,12 +78,23 @@ These techniques were used to combine multiple tables, calculate business metric
 - These three cities accounted for 25 out of 50 stores, representing 50% of the retail network.
 - Trivandrum and Vijayawada had the lowest store counts, with 2 stores each.
 
+#### Key Findings:
+-Bengaluru, Chennai, and Hyderabad collectively account for 25 of the 50 stores, representing 50% of the retail network.
+
+-The remaining 25 stores are distributed across seven cities. This distribution provides an opportunity to evaluate promotional performance in both larger retail markets and smaller regional markets.
+
+
 ### 3. Overall Revenue Performance
 
 - Revenue before promotions: ₹140.70 million.
 - Revenue after promotions: ₹247.98 million.
 - Incremental revenue: ₹107.28 million.
 - Overall revenue growth: 76.25%.
+
+#### Key Findings:
+-Festive campaigns are a proven revenue growth engine for AtliQ Mart, justifying continued promotional investment with appropriate discount targeting and also get advice from an industry expert. 
+
+-Further analysis of category-level revenue and profit margins would help identify the specific contributors to this growth and assess its financial sustainability
 
 ### 4. Diwali Campaign hithubCategory-wise ISU% Analysis
 
@@ -95,24 +105,27 @@ These techniques were used to combine multiple tables, calculate business metric
 - Grocery & Staples recorded the lowest ISU% at 18.0%, while contributing the highest sales volume in both periods.
 - Overall Diwali campaign ISU% was 66.2%.
 
+  #### Key Findings:
+-The product-level results highlight the importance of evaluating individual product performance rather than relying exclusively on category-level averages
+
+
 ### 5. Top Five Products by Incremental Revenue Percentage
 
 The analysis identified the following five products among the highest IR% performers across both campaigns:
 
-- P14 – Atliq Waterproof Immersion Rod
-- P13 – Atliq High Glo 15W LED Bulb
-- P15 – Atliq Home Essential 8 Product Combo
-- P08 – Atliq Double Bedsheet Set
-- P07 – Atliq Curtains
+- 1st Rank-P14 – Atliq Waterproof Immersion Rod
+- 2nd Rank-P13 – Atliq High Glo 15W LED Bulb
+- 3rd Rank-P15 – Atliq Home Essential 8 Product Combo
+- 4th Rank-P08 – Atliq Double Bedsheet Set
+- 5th Rank-P07 – Atliq Curtains
 
-**Note:** The product ranking shown in the presentation's visual differs from the numerical ranking in its SQL result table. The final rank order should be validated against the SQL output before publishing.
+  #### Key Findings:
+-All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
 
-## Recommendation
+-These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
+  
+#### **Contact**
 
-The following are additional areas for future analysis and are recommendations rather than findings established by the current dataset:
+Abhilasha- Data Analyst
 
-1. **Profitability Analysis:** Include product cost and profit margin data to evaluate the impact of promotional discounts on profitability.
-2. **Promotion Type Analysis:** Compare BOGOF, percentage discounts, and cashback offers to understand their impact on sales volume and revenue.
-3. **City-wise Sales Analysis:** Evaluate revenue and sales performance across cities to identify regional opportunities.
-4. **Inventory Planning:** Combine sales performance with inventory data to support stock allocation during promotional periods.
-5. **Customer Analysis:** Incorporate customer-level data to study repeat purchases and customer response to different promotional offers.
+📧 Email: connectspace.abhilasha@gmail.com
