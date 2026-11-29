@@ -48,15 +48,15 @@ AtliQ Mart's Sales Director wanted to evaluate the effectiveness of its festive 
 
 Key SQL concepts and techniques applied:
 
--SELECT and DISTINCT – Data retrieval and identification of unique records.
--WHERE – Filtering campaign and promotional information.
--JOIN – Combining sales, product, campaign, and store tables.
--GROUP BY – Category-wise and city-wise aggregation.
--ORDER BY – Sorting and ranking analytical results.
--Aggregate Functions – SUM and COUNT for sales and store metrics.
--CASE Statements – Calculating revenue based on promotional pricing structures.
--Common Table Expressions (CTEs) – Organizing complex analytical queries.
--Ranking Functions – Identifying top-performing products.
+- SELECT and DISTINCT – Data retrieval and identification of unique records.
+- WHERE – Filtering campaign and promotional information.
+- JOIN – Combining sales, product, campaign, and store tables.
+- GROUP BY – Category-wise and city-wise aggregation.
+- ORDER BY – Sorting and ranking analytical results.
+- Aggregate Functions – SUM and COUNT for sales and store metrics.
+- CASE Statements – Calculating revenue based on promotional pricing structures.
+- Common Table Expressions (CTEs) – Organizing complex analytical queries.
+- Ranking Functions – Identifying top-performing products.
 
 These techniques were used to combine multiple tables, calculate business metrics, compare promotional performance, and identify key results.
 
