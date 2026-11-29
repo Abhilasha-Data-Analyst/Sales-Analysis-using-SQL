@@ -105,7 +105,7 @@ BOGOF offers creates a substantial price reduction, making it important to evalu
 - Grocery & Staples recorded the lowest ISU% at 18.0%, while contributing the highest sales volume in both periods.
 - Overall Diwali campaign ISU% was 66.2%.
 
-  #### Key Findings:
+#### Key Findings:
 - The product-level results highlight the importance of evaluating individual product performance rather than relying exclusively on category-level averages
 
 
@@ -119,8 +119,8 @@ The analysis identified the following five products among the highest IR% perfor
 - 4th Rank-P08 – Atliq Double Bedsheet Set
 - 5th Rank-P07 – Atliq Curtains
 
-  #### Key Findings:
-##### - All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
+#### Key Findings:
+- All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
 
 - These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
   
