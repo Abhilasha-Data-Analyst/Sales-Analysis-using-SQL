@@ -1,5 +1,5 @@
-<img width="131" height="131" alt="image" src="https://github.com/user-attachments/assets/427930c3-b741-4d9a-acb0-71ce241910d0" />
-# Sales-Analysis-using-SQL
+
+# <img width="131" height="131" alt="image" src="https://github.com/user-attachments/assets/427930c3-b741-4d9a-acb0-71ce241910d0" /> Sales-Analysis-using-SQL
 
 ## 1. About the Project
 
