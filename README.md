@@ -120,7 +120,7 @@ The analysis identified the following five products among the highest IR% perfor
 - 5th Rank-P07 – Atliq Curtains
 
   #### Key Findings:
-- All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
+##### - All five products belong to Home Appliances, Combo1, and Home Care. Grocery & Staples and Personal Care did not feature in the top five.
 
 - These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
   
