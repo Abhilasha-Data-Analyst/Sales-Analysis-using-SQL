@@ -35,7 +35,6 @@ AtliQ Mart's Sales Director wanted to evaluate the effectiveness of its festive 
 4. Identify the top five products based on IR% across both campaigns.
 5. Identify products with base prices above ₹500 included in BOGOF promotions.
 6. Analyze the distribution of supermarkets across different cities.
-7. Provide data-driven recommendations for future promotional planning.
 
 ## 6. Business Metrics and KPIs
 
