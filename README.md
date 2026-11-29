@@ -69,7 +69,7 @@ These techniques were used to combine multiple tables, calculate business metric
 - P14 – Atliq Waterproof Immersion Rod: ₹1,020 (effective unit price: ₹510).
 
 #### Key Findings:
-BOGOF offers creates a substantial price reduction, making it important to evaluate the associated sales volume and profitability before repeating the same offer. (Get advice from an industry expert)
+- BOGOF offers creates a substantial price reduction, making it important to evaluate the associated sales volume and profitability before repeating the same offer. (Get advice from an industry expert)
 
 ### Q2. What is the overview of the number of stores across each city?
 
