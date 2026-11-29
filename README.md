@@ -1,5 +1,4 @@
-# Sales-Analysis-using-SQL
-# AtliQ Mart Festive Promotion: Sales Analysis
+# Festive Promotion Sales-Analysis-using-SQL
 
 ## 1. About the Project
 
