@@ -125,8 +125,6 @@ The analysis identified the following five products among the highest IR% perfor
 
 - These results can help prioritize further evaluation of high-performing products and identify opportunities to improve promotional strategies for other categories.
   
-#### **Contact**
-
-Abhilasha- Data Analyst
-
+#### **Contact**: 
+Abhilasha
 📧 Email: connectspace.abhilasha@gmail.com
